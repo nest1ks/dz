@@ -1,0 +1,202 @@
+body {
+margin: 0;
+font-family: 'Roboto', sans-serif;
+color: #212121;
+background: #ffffff;
+}
+
+.header {
+height: 60px;
+padding: 0 7%;
+display: flex;
+align-items: center;
+gap: 55px;
+background: #ffffff;
+}
+
+.logo {
+color: #2196f3;
+font-size: 22px;
+font-weight: 700;
+text-decoration: none;
+}
+
+.logo span {
+color: #212121;
+}
+
+nav {
+display: flex;
+gap: 32px;
+}
+
+nav a {
+color: #212121;
+font-size: 13px;
+text-decoration: none;
+}
+
+nav a:hover {
+color: #2196f3;
+}
+
+.contacts {
+display: flex;
+gap: 24px;
+margin-left: auto;
+}
+
+.contacts a {
+color: #757575;
+font-size: 11px;
+text-decoration: none;
+}
+
+.hero {
+height: 245px;
+background: #2f303a;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+text-align: center;
+}
+
+.hero h1 {
+color: white;
+font-size: 30px;
+font-weight: 900;
+line-height: 1.17;
+}
+
+.hero button {
+background: #2196f3;
+color: white;
+border: none;
+border-radius: 4px;
+padding: 10px 22px;
+font-weight: 700;
+cursor: pointer;
+}
+
+.features {
+padding: 42px 7% 25px;
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 25px;
+}
+
+.features h3 {
+font-size: 11px;
+}
+
+.features p {
+color: #757575;
+font-size: 11px;
+line-height: 1.5;
+}
+
+.work {
+padding: 25px 7% 45px;
+}
+
+.work h2,
+.team h2 {
+text-align: center;
+font-size: 24px;
+margin-bottom: 28px;
+}
+
+.work-list {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 18px;
+}
+
+.work-list img {
+width: 100%;
+height: 180px;
+object-fit: cover;
+}
+
+.team {
+background: #f5f4fa;
+padding: 45px 7% 55px;
+}
+
+.team-list {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 18px;
+}
+
+.card {
+background: white;
+text-align: center;
+box-shadow: 0 2px 4px rgba(0,0,0,0.12);
+}
+
+.card img {
+width: 100%;
+height: 170px;
+object-fit: cover;
+}
+
+.card h3 {
+font-size: 13px;
+font-weight: 500;
+}
+
+.card p {
+color: #757575;
+font-size: 11px;
+}
+
+footer {
+background: #2f303a;
+padding: 28px 7%;
+color: white;
+}
+
+.footer-logo {
+color: #2196f3;
+font-size: 21px;
+font-weight: 700;
+text-decoration: none;
+}
+
+address {
+margin-top: 10px;
+font-size: 11px;
+font-style: normal;
+line-height: 2;
+}
+
+address a {
+color: rgba(255,255,255,0.65);
+text-decoration: none;
+}
+
+@media (max-width: 700px) {
+.header {
+height: auto;
+padding: 15px 5%;
+flex-wrap: wrap;
+}
+
+.contacts {
+    margin-left: 0;
+    flex-wrap: wrap;
+}
+
+.features {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.work-list {
+    grid-template-columns: 1fr;
+}
+
+.team-list {
+    grid-template-columns: repeat(2, 1fr);
+}}
