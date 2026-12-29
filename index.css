@@ -188,7 +188,8 @@ flex-wrap: wrap;
     flex-wrap: wrap;
 }
 
-{ display: flex;
+ 
+.features {display: flex;
     flex-direction: column;
     gap: 10px;
 }
