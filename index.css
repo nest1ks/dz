@@ -108,8 +108,8 @@ margin-bottom: 28px;
 }
 
 .work-list {
-display: grid;
-grid-template-columns: repeat(3, 1fr);
+display: flex;
+
 gap: 18px;
 }
 
@@ -125,8 +125,7 @@ padding: 45px 7% 55px;
 }
 
 .team-list {
-display: grid;
-grid-template-columns: repeat(4, 1fr);
+display: flex;
 gap: 18px;
 }
 
@@ -189,8 +188,9 @@ flex-wrap: wrap;
     flex-wrap: wrap;
 }
 
-.features {
-    grid-template-columns: repeat(2, 1fr);
+{ display: flex;
+    flex-direction: column;
+    gap: 10px;
 }
 
 .work-list {
